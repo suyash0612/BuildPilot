@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuildPilot 5.0</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://aistudiocdn.com/react@^19.2.1",
+        "react/": "https://aistudiocdn.com/react@^19.2.1/",
+        "react-dom": "https://aistudiocdn.com/react-dom@^19.2.1",
+        "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+        "react-dom/client": "https://aistudiocdn.com/react-dom@^19.2.1/client",
+        "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0"
+      }
+    }
+    </script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              apple: {
+                bg: '#F5F5F7',
+                card: '#FFFFFF',
+                border: '#E5E5E5',
+                text: '#1D1D1F',
+                subtext: '#86868B',
+                accent: '#4C82FB', // BuildPilot Blue
+                accentHover: '#0077ED',
+              }
+            },
+            boxShadow: {
+              // Updated with Blue Glow (#4C82FB)
+              'glass': '0 12px 36px -4px rgba(76, 130, 251, 0.15), 0 4px 12px -2px rgba(76, 130, 251, 0.08)',
+              'glass-hover': '0 20px 50px -8px rgba(76, 130, 251, 0.22), 0 8px 24px -4px rgba(76, 130, 251, 0.12)',
+              'dock': '0 16px 48px -4px rgba(76, 130, 251, 0.18)',
+              'soft': '0 4px 20px rgba(0, 0, 0, 0.04)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #f2f4f8; /* Slightly darker than pure white for contrast */
+        background-image: radial-gradient(circle at 50% 0%, rgba(76, 130, 251, 0.08), transparent 60%);
+        color: #1D1D1F;
+      }
+      /* Custom thin scrollbar */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: rgba(76, 130, 251, 0.2); 
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: rgba(76, 130, 251, 0.4); 
+      }
+    </style>
+</head>
+<body class="overflow-hidden h-screen w-screen selection:bg-[#4C82FB]/20 selection:text-[#4C82FB]">
+    <div id="app" class="h-full w-full"></div>
+    <script type="module" src="./index.tsx"></script>
+</body>
+</html>
